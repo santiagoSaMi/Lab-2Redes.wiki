@@ -1,4 +1,4 @@
-![logo](https://github.com/santiagoSaMi/Lab-2Redes/blob/main/logo_sabana.png)
+![](https://github.com/santiagoSaMi/Lab-2Redes/blob/main/logo_sabana.png)
 ## Lab#2 - Laboratorio de Redes: Configuración de LAN con Cisco Packet Tracer
 ### Integrantes: 
 * Santiago Sabogal Millan (0000288117)
