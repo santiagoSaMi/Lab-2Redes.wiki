@@ -32,19 +32,19 @@ Para llevar a cabo este laboratorio, se realizaron los siguientes pasos:
 ## 3. Aspectos teóricos
 Los siguientes conceptos son claves para la realización de este laboratorio. Comprender estos conceptos es fundamental para la configuración y el mantenimiento efectivos de redes de área local.
 
-**Red de Área Local (LAN):** Una red de área local (LAN) es una red de computadoras que abarca un área pequeña, como una casa, un edificio de oficinas o un campus universitario. Las LAN permiten la comunicación entre dispositivos cercanos, como computadoras, impresoras y dispositivos de almacenamiento, utilizando tecnologías de red cableadas e inalámbricas.
+**Red de Área Local (LAN):** Una red de área local (LAN) es una red de computadoras que abarca un área pequeña, como una casa, un edificio de oficinas o un campus universitario. Las LAN permiten la comunicación entre dispositivos cercanos, como computadoras, impresoras y dispositivos de almacenamiento, utilizando tecnologías de red cableadas e inalámbricas.[11]
 
-**Switch Cisco:** Un switch Cisco es un dispositivo de red utilizado para interconectar dispositivos en una LAN. Los switches operan en la capa de enlace de datos del modelo OSI y facilitan la comunicación entre dispositivos al aprender y enviar tráfico a través de puertos específicos.
+**Switch Cisco:** Un switch Cisco es un dispositivo de red utilizado para interconectar dispositivos en una LAN. Los switches operan en la capa de enlace de datos del modelo OSI y facilitan la comunicación entre dispositivos al aprender y enviar tráfico a través de puertos específicos.[10]
 
-**Router Cisco:** Un router Cisco es un dispositivo de red utilizado para interconectar redes diferentes, como LANs y WANs. Los routers operan en la capa de red del modelo OSI y utilizan tablas de enrutamiento para determinar la mejor ruta para enviar datos entre redes.
+**Router Cisco:** Un router Cisco es un dispositivo de red utilizado para interconectar redes diferentes, como LANs y WANs. Los routers operan en la capa de red del modelo OSI y utilizan tablas de enrutamiento para determinar la mejor ruta para enviar datos entre redes.[9]
 
-**Dirección IP:** Una dirección IP es un identificador único asignado a cada dispositivo en una red IP. Las direcciones IP se utilizan para direccionar y enrutar el tráfico de red en Internet y en redes privadas. Las direcciones IP pueden ser estáticas o dinámicas y se dividen en dos tipos principales: direcciones IPv4 (por ejemplo, 192.168.1.1) y direcciones IPv6 (por ejemplo, 2001:0db8:85a3:0000:0000:8a2e:0370:7334).
+**Dirección IP:** Una dirección IP es un identificador único asignado a cada dispositivo en una red IP. Las direcciones IP se utilizan para direccionar y enrutar el tráfico de red en Internet y en redes privadas. Las direcciones IP pueden ser estáticas o dinámicas y se dividen en dos tipos principales: direcciones IPv4 (por ejemplo, 192.168.1.1) y direcciones IPv6 (por ejemplo, 2001:0db8:85a3:0000:0000:8a2e:0370:7334).[8]
 
-**VLAN (Virtual LAN):** Una VLAN es una red lógica que agrupa dispositivos en una LAN, incluso si no están físicamente conectados al mismo switch. Las VLANs permiten segmentar una red física en múltiples redes lógicas, lo que mejora la seguridad, la gestión de tráfico y la escalabilidad de la red.
+**VLAN (Virtual LAN):** Una VLAN es una red lógica que agrupa dispositivos en una LAN, incluso si no están físicamente conectados al mismo switch. Las VLANs permiten segmentar una red física en múltiples redes lógicas, lo que mejora la seguridad, la gestión de tráfico y la escalabilidad de la red.[7]
 
-**Protocolo Spanning Tree (STP, 802.1D):** El protocolo Spanning Tree (STP) es un protocolo de red utilizado para evitar bucles en topologías de red redundantes. STP opera a nivel de capa 2 del modelo OSI y selecciona automáticamente los caminos óptimos a través de la red, desactivando los puertos redundantes para evitar bucles de datos.
+**Protocolo Spanning Tree (STP, 802.1D):** El protocolo Spanning Tree (STP) es un protocolo de red utilizado para evitar bucles en topologías de red redundantes. STP opera a nivel de capa 2 del modelo OSI y selecciona automáticamente los caminos óptimos a través de la red, desactivando los puertos redundantes para evitar bucles de datos.[6]
 
-**Telnet:** Telnet es un protocolo de red utilizado para acceder y gestionar dispositivos de forma remota a través de la red. Telnet permite a los usuarios iniciar sesiones de terminal en dispositivos remotos y ejecutar comandos como si estuvieran físicamente conectados al dispositivo.
+**Telnet:** Telnet es un protocolo de red utilizado para acceder y gestionar dispositivos de forma remota a través de la red. Telnet permite a los usuarios iniciar sesiones de terminal en dispositivos remotos y ejecutar comandos como si estuvieran físicamente conectados al dispositivo.[5]
 
 ## 4. Resultados y Análisis
 A continuación se presentan los resultados obtenidos y los análisis realizados durante el laboratorio:
@@ -90,6 +90,6 @@ Durante el proceso tuvimos problemas con la conexión de uno de los computadores
 
 ​[9]	C. Burdova, “¿Qué es un router y cuál es su función?”, AVG. Consultado: el 3 de abril de 2024. [En línea]. Disponible en: https://www.avg.com/es/signal/what-is-a-router 
 
-​[10]	Cisco Systems Inc, “Lo que usted necesita saber sobre routers y switches.”, San José, 2012. 
+​[10]	Cisco Systems Inc, “Lo que usted necesita saber sobre routers y switches.”, San José, 2012. [En línea]. Disponible en: https://www.cisco.com/c/dam/global/es_mx/assets/ofertas/desconectadosanonimos/routing/pdfs/brochure_redes.pdf
 
 ​[11]	Cloudfare, “¿Qué es una LAN (red de área local)?”, Cloudfare. Consultado: el 3 de abril de 2024. [En línea]. Disponible en: https://www.cloudflare.com/es-es/learning/network-layer/what-is-a-lan/ 
