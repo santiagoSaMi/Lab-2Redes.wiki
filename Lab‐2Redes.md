@@ -69,9 +69,11 @@ A continuación se presentan los resultados obtenidos y los análisis realizados
 Durante el desarrollo de este laboratorio de configuración de LAN con Cisco Packet Tracer, se han alcanzado varios objetivos clave relacionados con la comprensión y aplicación de conceptos fundamentales de redes de área local (LAN) y la configuración de dispositivos de red Cisco. En resumen, este laboratorio proporcionó una valiosa experiencia práctica en la configuración y administración de redes de área local con dispositivos Cisco. Se fortalecieron habilidades técnicas, se mejoró la comprensión de conceptos clave y se subrayó la importancia de la documentación precisa y exhaustiva en entornos de red.
 
 ## 6. Retos y Recomendaciones
-Durante el proceso tuvimos problemas con la conexión de uno de los computadores, específicamente del PC1 a PC4, por lo que nos vimos forzados a usar recursos externos como videos de YouTube y páginas Web especializadas en el tema. Por fortuna, logramos solucionar el problema y el sistema cumplió con los requerimientos.
+Durante el proceso tuvimos problemas con la conexión de uno de los computadores, específicamente del PC1 a PC4, por lo que nos vimos forzados a usar recursos externos como videos de YouTube y páginas Web especializadas[2][3] en el tema. Por fortuna, logramos solucionar el problema y el sistema cumplió con los requerimientos.
 
 ## 7. Referencias
 [1] Cisco Packet Tracer, versión 8.2.1, Cisco Systems, San Jose, CA, 2019.
 
-[2] J. Lopez, "¿Cómo funciona Internet?," Blog Think Big, 2022. [En línea]. Disponible: https://blogthinkbig.com/como-funciona-internet. [Accedido: febrero 16, 2024].
+​​[2]	“Encapsulación en Cisco Packet tracer”, DWORLD. Consultado: el 3 de abril de 2024. [En línea]. Disponible en: https://devworlds.blogspot.com/2018/01/encapsulacion-en-cisco-packet-tracer.html 
+
+​[3]	Viktor17gt, “Configure VLAN in Cisco Packet Tracer”, Autodesk Instructables. Consultado: el 3 de abril de 2024. [En línea]. Disponible en: https://www.instructables.com/Configure-VLAN-in-Cisco-Packet-Tracer/ 
