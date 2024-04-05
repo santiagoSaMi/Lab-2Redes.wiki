@@ -1,4 +1,4 @@
-![](https://github.com/santiagoSaMi/Lab-2Redes/blob/main/logo_sabana.png)
+![](https://github.com/santiagoSaMi/Lab-2Redes/blob/main/images/logo_sabana.png)
 ## Lab#2 - Laboratorio de Redes: Configuración de LAN con Cisco Packet Tracer
 ### Integrantes: 
 * Santiago Sabogal Millan (0000288117)
@@ -48,6 +48,14 @@ Los siguientes conceptos son claves para la realización de este laboratorio. Co
 
 ## 4. Resultados y Análisis
 A continuación se presentan los resultados obtenidos y los análisis realizados durante el laboratorio:
+![](https://github.com/santiagoSaMi/Lab-2Redes/blob/main/images/image_logical.png)
+Figura 1: Parte lógica
+
+![](https://github.com/santiagoSaMi/Lab-2Redes/blob/main/images/image_pc1_a_pc4.jpeg)
+Figura 2: Conexión PC1 a PC4
+
+![](https://github.com/santiagoSaMi/Lab-2Redes/blob/main/images/image_pc2_a_pc4.jpeg)
+Figura 3: Conexión PC2 a PC4
 
 **Configuración Básica de Dispositivos:** Se montó la topología lógica en Cisco Packet Tracer utilizando switches Cisco Serie 2960 y un router Cisco 2811. Se realizó la configuración básica de los dispositivos siguiendo los pasos proporcionados en las lecturas recomendadas.
 
