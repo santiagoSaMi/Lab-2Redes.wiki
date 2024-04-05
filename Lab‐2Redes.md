@@ -72,10 +72,24 @@ Durante el desarrollo de este laboratorio de configuración de LAN con Cisco Pac
 Durante el proceso tuvimos problemas con la conexión de uno de los computadores, específicamente del PC1 a PC4, por lo que nos vimos forzados a usar recursos externos como videos de YouTube y páginas Web especializadas[3][4] en el tema. Por fortuna, logramos solucionar el problema y el sistema cumplió con los requerimientos.
 
 ## 7. Referencias
-[1] Cisco Packet Tracer, versión 8.2.1, Cisco Systems, San Jose, CA, 2019.
+[1]     Cisco Packet Tracer, versión 8.2.1, Cisco Systems, San Jose, CA, 2019.
 
-[2] Juan Manuel Aranda Lopez King, "Cisco Switch - Basic configuration", Slides.
+[2]     "Redes y comunicación de datos", class notes for 4635, Departamento de ingeniería, Universidad de la Sabana, 2024.
 
 ​​[3]	“Encapsulación en Cisco Packet tracer”, DWORLD. Consultado: el 3 de abril de 2024. [En línea]. Disponible en: https://devworlds.blogspot.com/2018/01/encapsulacion-en-cisco-packet-tracer.html 
 
 ​[4]	Viktor17gt, “Configure VLAN in Cisco Packet Tracer”, Autodesk Instructables. Consultado: el 3 de abril de 2024. [En línea]. Disponible en: https://www.instructables.com/Configure-VLAN-in-Cisco-Packet-Tracer/ 
+
+​[5]	J. A. Castillo, “Telnet qué es y para qué sirve”, Profesional Review, Málaga, el 20 de enero de 2019. Consultado: el 3 de abril de 2024. [En línea]. Disponible en: https://www.profesionalreview.com/2019/01/20/telnet-que-es/ 
+
+​[6]	M. Escalante, “Qué es el Spanning Tree Protocol (STP)”, Abcxperts. Consultado: el 3 de abril de 2024. [En línea]. Disponible en: https://abcxperts.com/que-es-el-spanning-tree-protocol-stp/ 
+
+​[7]	eClassVirtual, “¿Qué es una VLAN y para qué se utiliza?”, eClassVirtual. Consultado: el 3 de abril de 2024. [En línea]. Disponible en: https://eclassvirtual.com/que-es-una-vlan-y-para-que-se-utiliza/ 
+
+​[8]	C. Burdova, “¿Qué es una dirección IP y cómo funciona?”, AVG. Consultado: el 3 de abril de 2024. [En línea]. Disponible en: https://www.avg.com/es/signal/what-is-an-ip-address 
+
+​[9]	C. Burdova, “¿Qué es un router y cuál es su función?”, AVG. Consultado: el 3 de abril de 2024. [En línea]. Disponible en: https://www.avg.com/es/signal/what-is-a-router 
+
+​[10]	Cisco Systems Inc, “Lo que usted necesita saber sobre routers y switches.”, San José, 2012. 
+
+​[11]	Cloudfare, “¿Qué es una LAN (red de área local)?”, Cloudfare. Consultado: el 3 de abril de 2024. [En línea]. Disponible en: https://www.cloudflare.com/es-es/learning/network-layer/what-is-a-lan/ 
